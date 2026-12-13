@@ -1,0 +1,62 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/00.md",
+    "title": "0. Prologue: What makes a problem computational?",
+    "part": "Prologue"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1. Rules and the systems that execute them",
+    "part": "Production and search"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2. Search control for state-transition problems",
+    "part": "Production and search"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3. Solving systems that break into subproblems",
+    "part": "Production and search"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4. Giving facts a language and proofs a rule",
+    "part": "Logic and deduction"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5. Managing a search for contradiction",
+    "part": "Logic and deduction"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6. Choosing a direction for rule-based inference",
+    "part": "Logic and deduction"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "7. Constructing plans from state changes",
+    "part": "Planning and objects"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "8. Refining, coordinating and repairing plans",
+    "part": "Planning and objects"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "9. Representing objects, relationships and exceptions",
+    "part": "Planning and objects"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "Prospectus. Designing systems that acquire and use knowledge",
+    "part": "Prospectus"
+  }
+]
